@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toriqul Islam | Computer Science Undergraduate &amp; Full-Stack Developer</title>
+  <meta name="description" content="Personal developer portfolio of Toriqul Islam — Computer Science undergraduate at AIUB majoring in Software Engineering with a minor in AI/Data Science. Projects in full-stack web, backend systems, and AI integration.">
+  <meta name="author" content="Toriqul Islam">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:;">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Toriqul Islam | Software Engineer &amp; Full-Stack Developer">
+  <meta property="og:description" content="Computer Science undergraduate at AIUB (Software Engineering major, AI/Data Science minor) building full-stack applications, backend rule engines, and AI-assisted systems.">
+  <meta property="og:image" content="assets/images/profile1.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/sections.css">
+
+  <script src="js/theme-init.js"></script>
+  <script src="js/data/portfolioData.js" defer></script>
+  <script src="js/utils/dom.js" defer></script>
+  <script src="js/components/themeManager.js" defer></script>
+  <script src="js/components/navigation.js" defer></script>
+  <script src="js/components/skillsRenderer.js" defer></script>
+  <script src="js/components/projectRenderer.js" defer></script>
+  <script src="js/components/contactForm.js" defer></script>
+  <script src="js/components/revealObserver.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#home" aria-label="Toriqul Islam Home">
+        <span class="brand-mark" aria-hidden="true">TI</span>
+        <span>Toriqul Islam</span>
+      </a>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link is-active" href="#home" aria-current="location">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm mobile-nav-resume" href="assets/resume/Toriqul-Islam-Resume.pdf" download="Toriqul-Islam-Resume.pdf">
+          Download Resume
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn--primary btn--sm header-resume-btn" href="assets/resume/Toriqul-Islam-Resume.pdf" download="Toriqul-Islam-Resume.pdf">
+          Download Resume
+        </a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Switch to dark theme" aria-pressed="false" title="Toggle theme">
+          <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+        </button>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-controls="primaryNav" aria-expanded="false" aria-label="Open navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section id="home" class="section hero-section">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">Dhaka, Bangladesh &middot; Open to Internships &amp; Junior Developer Roles</div>
+          <h1 class="hero-name">Toriqul Islam</h1>
+          <p class="hero-title">Computer Science Undergraduate | Software Engineer | Full-Stack Developer</p>
+          <p class="hero-intro">
+            I am a Computer Science undergraduate at AIUB, majoring in Software Engineering with a minor in AI/Data Science. I enjoy building software, exploring new technologies, solving problems, and learning through practical implementation.
+          </p>
+
+          <div class="hero-cta-row">
+            <a class="btn btn--primary" href="#projects">View Projects</a>
+            <a class="btn btn--secondary" href="assets/resume/Toriqul-Islam-Resume.pdf" download="Toriqul-Islam-Resume.pdf">
+              Download Resume
+            </a>
+            <a class="btn btn--ghost" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social profiles">
+            <a class="social-link" href="https://github.com/tro1q" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/toriqul-islam-8915072bb/" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="social-link" href="https://www.instagram.com/toriq_islm/" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm9.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/>
+              </svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-photo-frame">
+            <img src="assets/images/profile1.png" alt="Portrait of Toriqul Islam, Computer Science undergraduate and full-stack developer" width="640" height="640" fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="hero-photo-caption">Toriqul Islam &middot; B.Sc. CSE (AIUB)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Practical Engineering, Structured Problem-Solving</h2>
+          <p class="section-lead">Focused on writing clear, maintainable software and learning how full-stack applications, AI workflows, and backend systems operate end to end.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I am an undergraduate Computer Science and Engineering student at American International University-Bangladesh (AIUB), majoring in Software Engineering with a minor in AI/Data Science. My core academic focus is on translating computer science fundamentals into reliable, well-structured software.
+            </p>
+            <p>
+              I learn best through hands-on implementation—building full-stack web applications with React, Node.js, Express.js, and MongoDB, designing deterministic backend rule engines, and integrating LLM-powered analysis workflows into practical tools.
+            </p>
+            <p>
+              Alongside application development, I have a growing interest in cybersecurity, Linux environments, and system architecture. Whether working on university projects or competitive hackathons, I value clean code organization, clear validation boundaries, and continuous improvement.
+            </p>
+          </div>
+
+          <aside class="card about-highlights reveal" aria-label="Developer profile summary">
+            <h3 class="about-highlights-title">Engineering Focus</h3>
+            <dl class="fact-list">
+              <div class="fact-item">
+                <dt class="fact-label">Academic Track</dt>
+                <dd class="fact-value">B.Sc. in CSE at AIUB &mdash; Software Engineering Major, AI/Data Science Minor</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="fact-label">Core Development Areas</dt>
+                <dd class="fact-value">Full-Stack Web Applications, REST APIs, Database Design &amp; Desktop Systems</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="fact-label">Applied AI &amp; Systems</dt>
+                <dd class="fact-value">LLM API Integration, Optimization Logic, Deterministic Decision Engines</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="fact-label">Additional Interests</dt>
+                <dd class="fact-value">Cybersecurity Fundamentals, Linux Workflows &amp; Software Architecture</dd>
+              </div>
+              <div class="fact-item">
+                <dt class="fact-label">Location</dt>
+                <dd class="fact-value">Dhaka, Bangladesh</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-lead">Formal computer science training grounded in software engineering principles, databases, networking, and algorithms.</p>
+        </div>
+
+        <div class="education-layout">
+          <div class="edu-stack">
+            <article class="card edu-card reveal">
+              <div class="edu-card-head">
+                <img class="edu-logo" src="assets/images/aiub-logo.png" alt="American International University-Bangladesh crest" width="240" height="238" loading="lazy" decoding="async">
+                <div>
+                  <div class="edu-meta-top">
+                    <h3 class="edu-degree">B.Sc. in Computer Science and Engineering</h3>
+                    <span class="badge">2026 (Ongoing)</span>
+                  </div>
+                  <p class="edu-institution">American International University-Bangladesh (AIUB) &middot; Dhaka, Bangladesh</p>
+                  <p class="edu-track">Software Engineering Major &middot; AI/Data Science Minor</p>
+                </div>
+              </div>
+
+              <div class="edu-coursework-label">Relevant Coursework</div>
+              <ul class="tag-list" aria-label="Relevant university coursework">
+                <li class="tag">Data Structures &amp; Algorithms</li>
+                <li class="tag">Object-Oriented Programming</li>
+                <li class="tag">Database Management Systems</li>
+                <li class="tag">Software Engineering</li>
+                <li class="tag">Web Technologies</li>
+                <li class="tag">Operating Systems</li>
+                <li class="tag">Computer Networks</li>
+              </ul>
+            </article>
+
+            <div class="edu-subcards">
+              <article class="card edu-subcard reveal">
+                <div class="edu-meta-top">
+                  <h3>Higher Secondary Certificate (HSC)</h3>
+                  <span class="badge">2023</span>
+                </div>
+                <p class="edu-subcard-meta">Mohammadpur Preparatory School and College &middot; Dhaka</p>
+                <p>Science track covering Physics, Chemistry, Biology, and Mathematics including calculus, algebra, and statistics.</p>
+              </article>
+
+              <article class="card edu-subcard reveal">
+                <div class="edu-meta-top">
+                  <h3>Secondary School Certificate (SSC)</h3>
+                  <span class="badge">2021</span>
+                </div>
+                <p class="edu-subcard-meta">Bangabandhu Sheikh Mujib Academy &middot; Dhaka</p>
+                <p>Foundation in Science, Mathematics, and English focused on analytical reasoning and problem-solving.</p>
+              </article>
+            </div>
+          </div>
+
+          <figure class="card campus-card reveal">
+            <div class="campus-card-img-wrap">
+              <img src="assets/images/aiub-campus.jpg" alt="American International University-Bangladesh campus building in Dhaka" width="900" height="1200" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="campus-card-caption">
+              <h3>AIUB Permanent Campus</h3>
+              <p>Kuril, Dhaka &mdash; B.Sc. Computer Science &amp; Engineering</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Technical Skills</span>
+          <h2 class="section-title">Technologies &amp; Engineering Toolkit</h2>
+          <p class="section-lead">Categorized languages, frameworks, databases, and development practices applied across academic and hackathon projects.</p>
+        </div>
+
+        <div id="skillsGrid" class="skills-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Projects</span>
+          <h2 class="section-title">Featured Engineering Projects</h2>
+          <p class="section-lead">Full-stack applications, deterministic backend systems, AI-assisted optimization tools, and desktop database software.</p>
+        </div>
+
+        <div id="projectFilterBar" class="filter-bar" role="group" aria-label="Filter featured projects by category"></div>
+        <div id="featuredProjectsGrid" class="projects-grid"></div>
+
+        <div class="foundational-subsection">
+          <h3 class="subsection-title">Foundational Web &amp; JavaScript Projects</h3>
+          <p class="subsection-lead">Earlier browser interfaces and DOM logic exercises built while strengthening core HTML, CSS, and Vanilla JavaScript skills.</p>
+          <div id="foundationalProjectsGrid" class="foundational-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & ACHIEVEMENTS -->
+    <section id="experience" class="section section--alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Experience &amp; Achievements</span>
+          <h2 class="section-title">Hackathons, Workshops &amp; Practical Engineering</h2>
+          <p class="section-lead">Competitive hackathon builds, technical workshops, and hands-on engineering work completed during university.</p>
+        </div>
+
+        <div class="experience-grid">
+          <div class="timeline-list">
+            <article class="card timeline-card reveal">
+              <div class="timeline-head">
+                <h3 class="timeline-title">RUET CSE Fest 2K27 &mdash; Byte City AI Hackathon (Mission 01)</h3>
+                <span class="badge">Hackathon Participant</span>
+              </div>
+              <p class="timeline-org">Project: Night Watch &mdash; Stateful Transaction Decision Engine</p>
+              <p class="timeline-desc">
+                Developed a stateful HTTP transaction decision engine in Node.js with deterministic rule evaluation, decision prioritization, strict API validation, and automated tests covering transaction sequencing and rule behavior.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used at RUET hackathon">
+                <li class="tag">Node.js</li>
+                <li class="tag">HTTP APIs</li>
+                <li class="tag">Deterministic Rule Engine</li>
+                <li class="tag">Automated Testing</li>
+              </ul>
+            </article>
+
+            <article class="card timeline-card reveal">
+              <div class="timeline-head">
+                <h3 class="timeline-title">BUP CSE Fest 2026 &mdash; Hackathon</h3>
+                <span class="badge">Hackathon Participant</span>
+              </div>
+              <p class="timeline-org">Project: GridWise &mdash; 24-Hour Campus Microgrid Optimizer</p>
+              <p class="timeline-desc">
+                Built an AI-assisted microgrid optimization prototype in Python that interprets natural language operator notes into structured directives and coordinates solar, battery storage, and grid supply to minimize energy cost.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used at BUP hackathon">
+                <li class="tag">Python</li>
+                <li class="tag">AI/LLM Integration</li>
+                <li class="tag">Optimization</li>
+              </ul>
+            </article>
+
+            <article class="card timeline-card reveal">
+              <div class="timeline-head">
+                <h3 class="timeline-title">Undergraduate Software Engineering &amp; Full-Stack Projects</h3>
+                <span class="badge">Academic &amp; Self-Directed</span>
+              </div>
+              <p class="timeline-org">American International University-Bangladesh (AIUB)</p>
+              <p class="timeline-desc">
+                Designed and built multi-layer academic and personal software projects across web, desktop, and database stacks—including an AI-Powered Interview Preparation Platform (MERN), ClubKit role-based club portal, C#/.NET Gym Management System, and Java Swing Shop Management System.
+              </p>
+              <ul class="tag-list" aria-label="Skills practiced">
+                <li class="tag">MERN Stack</li>
+                <li class="tag">SQL &amp; MongoDB</li>
+                <li class="tag">C#/.NET</li>
+                <li class="tag">Java Swing</li>
+              </ul>
+            </article>
+          </div>
+
+          <figure class="card workshop-card reveal">
+            <div class="workshop-img-wrap">
+              <img src="assets/images/arduino-workshop.jpg" alt="Participants at the Workshop on Arduino Microcontroller at AIUB" width="1000" height="667" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="workshop-body">
+              <h3>Workshop on Arduino Microcontroller</h3>
+              <p>Hands-on campus workshop exploring embedded systems, microcontroller fundamentals, and hardware-software interaction at AIUB.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Contact</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-lead">Open to software engineering internships, junior developer roles, and technical collaborations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="card contact-card">
+              <div class="contact-card-meta">
+                <div class="contact-card-label">Email</div>
+                <a class="contact-card-value" href="mailto:toriqul6812@gmail.com">toriqul6812@gmail.com</a>
+              </div>
+              <button id="copyEmailBtn" class="btn btn--secondary btn--sm" type="button">Copy Email</button>
+            </div>
+
+            <div class="card contact-card">
+              <div class="contact-card-meta">
+                <div class="contact-card-label">GitHub</div>
+                <a class="contact-card-value" href="https://github.com/tro1q" target="_blank" rel="noopener noreferrer">github.com/tro1q</a>
+              </div>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/tro1q" target="_blank" rel="noopener noreferrer">Visit</a>
+            </div>
+
+            <div class="card contact-card">
+              <div class="contact-card-meta">
+                <div class="contact-card-label">LinkedIn</div>
+                <a class="contact-card-value" href="https://www.linkedin.com/in/toriqul-islam-8915072bb/" target="_blank" rel="noopener noreferrer">linkedin.com/in/toriqul-islam-8915072bb</a>
+              </div>
+              <a class="btn btn--ghost btn--sm" href="https://www.linkedin.com/in/toriqul-islam-8915072bb/" target="_blank" rel="noopener noreferrer">Visit</a>
+            </div>
+
+            <div class="card contact-card">
+              <div class="contact-card-meta">
+                <div class="contact-card-label">Instagram</div>
+                <a class="contact-card-value" href="https://www.instagram.com/toriq_islm/" target="_blank" rel="noopener noreferrer">instagram.com/toriq_islm</a>
+              </div>
+              <a class="btn btn--ghost btn--sm" href="https://www.instagram.com/toriq_islm/" target="_blank" rel="noopener noreferrer">Visit</a>
+            </div>
+          </div>
+
+          <form id="contactForm" class="card contact-form-card reveal" novalidate>
+            <h3 class="contact-form-title">Compose an Email Message</h3>
+            <p class="contact-form-note">This static portfolio validates your message locally and opens your default email client addressed to toriqul6812@gmail.com.</p>
+
+            <div class="form-grid">
+              <div class="form-field">
+                <label class="form-label" for="contactName">Your Name</label>
+                <input id="contactName" class="form-input" name="name" type="text" maxlength="80" autocomplete="name" placeholder="e.g. Alex Rahman" required aria-describedby="contactNameError">
+                <span id="contactNameError" class="form-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contactEmail">Your Email</label>
+                <input id="contactEmail" class="form-input" name="email" type="email" maxlength="120" autocomplete="email" placeholder="you@example.com" required aria-describedby="contactEmailError">
+                <span id="contactEmailError" class="form-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="contactSubject">Subject</label>
+                <input id="contactSubject" class="form-input" name="subject" type="text" maxlength="120" placeholder="Internship Opportunity / Project Collaboration" required aria-describedby="contactSubjectError">
+                <span id="contactSubjectError" class="form-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="contactMessage">Message</label>
+                <textarea id="contactMessage" class="form-input" name="message" maxlength="1500" placeholder="Write your message here..." required aria-describedby="contactMessageError"></textarea>
+                <span id="contactMessageError" class="form-error" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="contact-form-actions">
+              <button class="btn btn--primary" type="submit">Open in Email Client</button>
+              <span class="contact-form-hint">Opens mailto:toriqul6812@gmail.com</span>
+            </div>
+
+            <div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="projectModal" class="project-modal" aria-labelledby="modalTitle">
+    <div class="modal-header">
+      <div>
+        <span id="modalCategory" class="badge">Project Details</span>
+        <h3 id="modalTitle" class="modal-title"></h3>
+      </div>
+      <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="Close project details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <div id="modalMedia" class="modal-media"></div>
+      <div>
+        <div class="modal-section-label">Overview</div>
+        <p id="modalSummary" class="project-desc"></p>
+      </div>
+      <div>
+        <div class="modal-section-label">Key Implementation Highlights</div>
+        <ul id="modalHighlights" class="modal-list"></ul>
+      </div>
+      <div>
+        <div class="modal-section-label">Technologies Used</div>
+        <ul id="modalStack" class="tag-list"></ul>
+      </div>
+      <div id="modalActions" class="modal-actions"></div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Toriqul Islam. All rights reserved.</p>
+        <p>Built with semantic HTML, modular CSS, and zero-dependency JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="AI-Powered Interview Preparation Platform Architecture Diagram">
+  <defs>
+    <pattern id="grid-ip" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="#0b1120"/>
+  <rect width="640" height="360" fill="url(#grid-ip)"/>
+  <text x="32" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#60a5fa" letter-spacing="1.5">SYSTEM ARCHITECTURE · MERN + AI/LLM PIPELINE</text>
+
+  <!-- Node 1: React + Vite Client -->
+  <rect x="32" y="88" width="164" height="176" rx="10" fill="#131c2e" stroke="#2c3e5e" stroke-width="1.5"/>
+  <rect x="32" y="88" width="164" height="34" rx="10" fill="#172554"/>
+  <rect x="32" y="112" width="164" height="10" fill="#172554"/>
+  <text x="114" y="110" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" fill="#dbeafe">React + Vite UI</text>
+  <rect x="46" y="138" width="136" height="28" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="114" y="156" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Resume PDF Input</text>
+  <rect x="46" y="176" width="136" height="28" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="114" y="194" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Job Description</text>
+  <rect x="46" y="214" width="136" height="28" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="114" y="232" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Auth &amp; Game Plan</text>
+
+  <!-- Arrow 1 -->
+  <line x1="196" y1="176" x2="232" y2="176" stroke="#3b82f6" stroke-width="2"/>
+  <polygon points="230,171 240,176 230,181" fill="#3b82f6"/>
+
+  <!-- Node 2: Express REST API -->
+  <rect x="240" y="88" width="168" height="176" rx="10" fill="#131c2e" stroke="#3b82f6" stroke-width="1.5"/>
+  <rect x="240" y="88" width="168" height="34" rx="10" fill="#1e3a8a"/>
+  <rect x="240" y="112" width="168" height="10" fill="#1e3a8a"/>
+  <text x="324" y="110" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" fill="#eff6ff">Node + Express API</text>
+  <rect x="254" y="138" width="140" height="30" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="324" y="157" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#93c5fd">Auth Middleware</text>
+  <rect x="254" y="178" width="140" height="32" rx="6" fill="#172554" stroke="#60a5fa"/>
+  <text x="324" y="198" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="600" fill="#eff6ff">AI Analysis Pipeline</text>
+  <rect x="254" y="220" width="140" height="28" rx="6" fill="#0f172a" stroke="#334155"/>
+  <text x="324" y="238" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#cbd5e1">Report Generator</text>
+
+  <!-- Arrow 2 -->
+  <line x1="408" y1="146" x2="444" y2="146" stroke="#3b82f6" stroke-width="2"/>
+  <polygon points="442,141 452,146 442,151" fill="#3b82f6"/>
+  <line x1="408" y1="224" x2="444" y2="224" stroke="#64748b" stroke-width="2"/>
+  <polygon points="442,219 452,224 442,229" fill="#64748b"/>
+
+  <!-- Node 3a: LLM Integration -->
+  <rect x="452" y="88" width="156" height="82" rx="10" fill="#131c2e" stroke="#2c3e5e" stroke-width="1.5"/>
+  <text x="530" y="118" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" fill="#dbeafe">LLM API Service</text>
+  <text x="530" y="138" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Tailored Q&amp;A +</text>
+  <text x="530" y="154" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Resume Summary</text>
+
+  <!-- Node 3b: MongoDB -->
+  <rect x="452" y="182" width="156" height="82" rx="10" fill="#131c2e" stroke="#2c3e5e" stroke-width="1.5"/>
+  <text x="530" y="212" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="700" fill="#dbeafe">MongoDB Store</text>
+  <text x="530" y="232" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">User Profiles &amp;</text>
+  <text x="530" y="248" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94a3b8">Saved Reports</text>
+
+  <!-- Footer strip -->
+  <text x="32" y="324" font-family="ui-monospace, monospace" font-size="11" fill="#64748b">REST Endpoints · End-to-End Report Persistence · Responsive Dashboard</text>
+</svg>
